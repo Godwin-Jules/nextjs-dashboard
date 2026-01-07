@@ -1,9 +1,3 @@
-type Props = {}
-
-const Page = (props: Props) => {
-  return (
-    <p>Invoices Page</p>
-  )
+export default function Page() {
+  return <div>Invoices Page</div>;
 }
-
-export default Page
